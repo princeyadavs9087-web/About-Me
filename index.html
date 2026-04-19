@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* Profile */
+.profile {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.profile-box {
+    position: relative;
+    border-radius: 22px;
+    padding: 3px;
+    background: linear-gradient(270deg, #22c55e, #8b5cf6, #22c55e);
+    background-size: 400% 400%;
+    animation: glowMove 9s ease infinite;
+}
+
+@keyframes glowMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.profile-box img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* Text */
+.name {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.quote {
+    text-align: center;
+    font-style: italic;
+    color: #cbd5f5;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+.card {
+    background: rgba(30, 41, 59, 0.6);
+    backdrop-filter: blur(12px);
+    padding: 16px;
+    border-radius: 14px;
+    margin-bottom: 12px; /* reduced gap */
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.05);
+    text-decoration: none;
+    color: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px rgba(139,92,246,0.4);
+}
+
+/* Last card spacing */
+.card:last-child {
+    margin-bottom: 10px;
+}
+
+/* Icon */
+.icon {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(45deg, #22c55e, #8b5cf6);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon i {
+    font-size: 18px;
+    color: white;
+}
+
+/* Text block */
+.text-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.heading {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 3px;
+}
+
+.detail {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+/* Footer (perfect spacing) */
+.footer {
+    margin-top: 20px;   /* reduced gap */
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+.footer-line {
+    width: 75%;
+    height: 1px;
+    margin: 0 auto 10px;
+    background: linear-gradient(to right, transparent, #8b5cf6, transparent);
+}
+
+.footer-text {
+    font-size: 12.5px;
+    color: #94a3b8;
+    letter-spacing: 1px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Profile -->
+    <div class="profile">
+        <div class="profile-box">
+            <img src="https://i.postimg.cc/4d9BC43s/IMG-20260402-135548-652.jpg">
+        </div>
+    </div>
+
+    <div class="name">Hey there! I'm Prince Kumar</div>
+    <div class="quote">"Dream Big, Hustle Hard, and Never Stop Exploring!"</div>
+
+    <!-- Cards -->
+
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <div class="text-box">
+            <div class="heading">Education</div>
+            <div class="detail">𝐂ʟᴀss 𝟏𝟏𝐭𝐡 (PCMB) | 𝐁ᴀᴛᴄʜ: 𝟐𝟎𝟐𝟔-𝟐𝟖</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <div class="text-box">
+            <div class="heading">Location</div>
+            <div class="detail">ʙɪʜᴀʀ , 𝐈ɴᴅɪᴀ 🚩</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-cake-candles"></i>
+        </div>
+        <div class="text-box">
+            <div class="heading">Birthday</div>
+            <div class="detail"> 𝟲 ᴅᴇᴄᴇᴍʙᴇʀ 💐❤️‍🩹</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+        </div>
+        <div class="text-box">
+            <div class="heading">Skills</div>
+            <div class="detail">𝐇𝐞𝐡𝐞... 𝐍𝐨𝐭𝐡𝐢𝐧𝐠 ☠️ </div>
+        </div>
+    </div>
+
+  
+
+    <div class="card">
+        <div class="icon">
+            <i class="fa-solid fa-quote-left"></i>
+        </div>
+        <div class="text-box">
+            <div class="heading">Motto</div>
+            <div class="detail">𝐍ᴇᴠᴇʀ 𝐆ɪᴠᴇ 𝐔ᴘ 💯</div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <div class="footer-line"></div>
+    <div class="footer-text">© 2026 Copyright Reserved</div>
+</div>
+
+</body>
+</html>
